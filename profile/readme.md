@@ -14,3 +14,4 @@ Student of the brain exploring the world of computing.
 
 - **GitHub:** [github.com/mukailasam](https://github.com/mukailasam)
 - **LinkedIn:** [linkedin.com/in/mukailasam](https://linkedin.com/in/mukailasam)
+- **Email:** [n33ds0n@gmail.com](mailto:n33ds0n@gmail.com)
