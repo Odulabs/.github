@@ -4,7 +4,6 @@
 
 The personal lab of **Samsondeen Mukaila** 
 
-Student of the brain exploring the world of computing.
 
 `Computing | Art | Neuroscience | Philosophy | Research`
 
