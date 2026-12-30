@@ -1,7 +1,7 @@
 <div align="center">
 <img src="assets/logo.svg" alt="Odu Labs Logo" width="90" />
 
-> *“Ojú rí, ọkàn wádìí.”*  
+> *Ojú rí, ọkàn wádìí.*  
 > *(The eye sees, the mind investigates.)*
 
 The personal lab of **[Samsondeen Mukaila (Oluyanju)](https://linkedin.com/in/mukailasam)** 
